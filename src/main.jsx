@@ -42,7 +42,7 @@ import {
 } from 'lucide-react';
 import './styles.css';
 import { isSupabaseConfigured, supabase } from './supabaseClient';
-import wechatCommunityImage from './assets/wechat-community.jpg';
+import aiMoneyGuideImage from './assets/ai-money-guide-wechat.png';
 import skillExampleImage from '../agents/skills/gpt-image-2-style-library/assets/city-life-system-map.png';
 
 const fallbackRepoUrl = 'https://github.com/fuxiworkspace-lgtm/gpt-image2-visual-atlas';
@@ -60,12 +60,12 @@ const copy = {
     navCases: 'Cases',
     navSkill: 'Skill',
     navTemplates: 'Templates',
-    navVisualAtlas: 'Visual Atlas',
+    navVisualAtlas: 'AI Money Guide',
     navReversePrompt: 'Reverse Prompt',
     navCommunity: 'Community',
     navSponsor: 'API',
     navPersonalCommunity: 'Personal Community',
-    communityQrAlt: 'Agent Fangyu Aing WeChat community card for Visual Atlas',
+    communityQrAlt: 'WeChat search QR code for Agent Fangyu Aing',
     eyebrow: 'A living archive of image intelligence',
     title: 'Visual Atlas.',
     subtitle:
@@ -403,12 +403,12 @@ const copy = {
     navCases: '案例',
     navSkill: '技能',
     navTemplates: '模板',
-    navVisualAtlas: '视觉图鉴',
+    navVisualAtlas: 'AI 赚钱指南',
     navReversePrompt: '反推提示词',
     navCommunity: '交流群',
     navSponsor: 'API',
     navPersonalCommunity: '个人社区',
-    communityQrAlt: 'Agent 房语Aing 微信交流群卡片',
+    communityQrAlt: '微信搜一搜 Agent 房语Aing 二维码',
     eyebrow: '一座持续生长的视觉档案库',
     title: 'Visual Atlas\n视觉图鉴',
     subtitle:
@@ -1531,7 +1531,7 @@ function CommunityNavItem({ language }) {
         {t.navCommunity}
       </button>
       <span className="communityPopover" role="dialog" aria-label={t.navCommunity}>
-        <img src={wechatCommunityImage} alt={t.communityQrAlt} loading="lazy" />
+        <img src={aiMoneyGuideImage} alt={t.communityQrAlt} loading="lazy" />
       </span>
     </span>
   );
@@ -1595,7 +1595,7 @@ function ArchiveCommunityItem({ language }) {
           aria-label={t.navCommunity}
           style={{ left: `${position.left}px`, top: `${position.top}px` }}
         >
-          <img src={wechatCommunityImage} alt={t.communityQrAlt} loading="lazy" />
+          <img src={aiMoneyGuideImage} alt={t.communityQrAlt} loading="lazy" />
         </span>,
         document.body
       )
@@ -4735,7 +4735,7 @@ function App() {
                 <a href="#gallery">{t.navCases}</a>
                 <a href="#templates">{t.navTemplates}</a>
                 <a href="#agent-skill">{t.navSkill}</a>
-                <a className="visualAtlasNavLink" href="https://guide.fangyuai.xyz" target="_blank" rel="noreferrer" title={language === 'zh' ? '浏览 GPT-Image 2 生图案例与提示词' : 'Browse GPT-Image 2 image cases and prompts'}>
+                <a className="visualAtlasNavLink" href="https://guide.fangyuai.xyz" target="_blank" rel="noreferrer" title={language === 'zh' ? '打开 AI 赚钱指南' : 'Open the AI Money Guide'}>
                   <Sparkles size={15} aria-hidden="true" />
                   {t.navVisualAtlas}
                   <ArrowUpRight size={13} aria-hidden="true" />
